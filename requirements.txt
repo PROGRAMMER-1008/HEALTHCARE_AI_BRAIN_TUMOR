@@ -1,0 +1,28 @@
+# Healthcare AI — Brain Tumor Detection & Segmentation
+# Python 3.8 – 3.10 recommended
+
+# ── Core Data Science ─────────────────────────────────────────────
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# ── Deep Learning ─────────────────────────────────────────────────
+tensorflow==2.10.0     # Use tensorflow-gpu if you have CUDA
+
+# ── Image Processing ──────────────────────────────────────────────
+opencv-python-headless>=4.5.0
+Pillow>=8.0.0
+
+# ── Visualization ─────────────────────────────────────────────────
+matplotlib>=3.4.0
+seaborn>=0.11.0
+plotly>=5.0.0
+
+# ── Jupyter ───────────────────────────────────────────────────────
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
+ipywidgets>=7.6.0
+
+# ── Utilities ─────────────────────────────────────────────────────
+tqdm>=4.62.0

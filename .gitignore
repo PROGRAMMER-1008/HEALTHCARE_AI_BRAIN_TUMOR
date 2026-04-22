@@ -1,0 +1,52 @@
+# ── Dataset (too large for GitHub ~740MB) ────────────────────────
+data/
+
+# ── Trained model weights (exceed GitHub's 100MB limit) ──────────
+models/*.hdf5
+models/*.h5
+models/*.weights
+models/*.pb
+
+# ── Virtual environments ──────────────────────────────────────────
+brain_ai/
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# ── Jupyter checkpoints ───────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ── Python cache ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# ── OS files ──────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ── IDE files ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs and temporary files ──────────────────────────────────────
+*.log
+*.tmp
+*.temp
+logs/
+
+# ── Distribution / build ──────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+.eggs/
